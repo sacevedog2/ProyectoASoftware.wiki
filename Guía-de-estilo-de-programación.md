@@ -1,6 +1,8 @@
 # Guía de estilo de programación
 Para este proyecto utilizaremos 2 guías de estilos. **PEP8** que es el estándar oficial para formato y estilo (nombres, sangrías, imports, líneas, etc.) y **Django Coding Style (oficial)** que establece convenciones específicas para proyectos Django (nombres de apps, modelos, tests, etc.).
 
+---
+
 ## PEP 8.
 ### Formato y estructura
 - **Indentación:** 4 espacios (no tabs).  
@@ -27,6 +29,8 @@ Para este proyecto utilizaremos 2 guías de estilos. **PEP8** que es el estánda
 ### Comentarios y docstrings
 - Comentarios **claros y actualizados**.  
 - Docstrings en **clases, funciones y métodos públicos**.  
+
+---
 
 ## Django Coding Style
 
