@@ -2,7 +2,7 @@
 
 ## Descripción de la aplicación.
 El proyecto consiste en una plataforma de comercio electrónico especializada en moda y ropa, orientada a brindar una experiencia de usuario intuitiva, personalizada y eficiente. Los usuarios podrán registrarse, explorar el catálogo por categorías, añadir productos al carrito, generar pedidos y completar un proceso de pago simulado. El sistema se desarrollará con diseño orientado a objetos sobre una arquitectura robusta y escalable (patrón MVT con Django), garantizando mantenibilidad y crecimiento futuro.
-###Alcance (versión inicial).
+### Alcance (versión inicial).
 •	Módulos incluidos: autenticación y gestión de usuarios; catálogo y categorías; carrito de compras; checkout con generación de pedido y pago simulado; historial de pedidos; panel de administración para inventario (altas, bajas, precios, stock).
 •	Secciones: interfaz de usuario final (navegación y compra) y administrador (backoffice de inventario y pedidos) con control de acceso por roles.
 •	Datos y persistencia: base de datos SQLite3; uso de migraciones para la evolución del modelo de datos.
