@@ -5,8 +5,8 @@ El proyecto consiste en una plataforma de comercio electrónico especializada en
 
 ## Páginas.
 1. [Entregable](./Entregable)
-2. [Guía de estilo de programación](./Guía de estilo de programación)
-3. [Reglas de Programación](./Reglas de Programación)
+2. [Guía de estilo de programación](./Guía)
+3. [Reglas de Programación](./Reglas)
 
 ## Integrantes del equipo.
 - Juan Pablo Corena.
