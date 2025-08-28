@@ -26,9 +26,8 @@ El proyecto consiste en una plataforma de comercio electrónico especializada en
 
 - Para el equipo: control centralizado de inventario y pedidos, base técnica escalable, separación de responsabilidades (front/admin), reducción de errores operativos y facilidades para a futuro extender a pagos reales e integraciones futuras.
 
-## Diagra
-<img width="1076" height="508" alt="diagrama_de_clases drawio" src="https://github.com/user-attachments/assets/180949b5-deba-422e-b012-25c2cb3afcc8" />
-ma de clases.
+## Diagrama
+<img width="1076" height="508" alt="diagrama_de_clases drawio" src="https://github.com/user-attachments/assets/073c57d3-a9b6-47d3-a7da-8900549874f5" />
 
 ## Diagrama de arquitectura.
 
