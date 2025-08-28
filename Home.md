@@ -7,10 +7,10 @@ El proyecto consiste en una plataforma de comercio electrónico especializada en
 •	Secciones: interfaz de usuario final (navegación y compra) y administrador (backoffice de inventario y pedidos) con control de acceso por roles.
 •	Datos y persistencia: base de datos SQLite3; uso de migraciones para la evolución del modelo de datos.
 •	Seguridad y buenas prácticas: sesiones y autorización; organización por apps; principios DRY/ETC.
-Actores.
+## Actores.
 •	Visitante: navega el catálogo y categorías.
 •	Usuario registrado (cliente): gestiona cuenta, crea carrito, realiza pedidos, consulta historial.
 •	Administrador: gestiona inventario (productos, categorías, precios, stock) y revisa pedidos.
-Beneficios esperados.
+## Beneficios esperados.
 •	Para el usuario: navegación clara y rápida, proceso de compra simple y confiable, histórico de compras.
 •	Para el equipo: control centralizado de inventario y pedidos, base técnica escalable, separación de responsabilidades (front/admin), reducción de errores operativos y facilidades para a futuro extender a pagos reales e integraciones futuras.
