@@ -23,3 +23,8 @@ El proyecto consiste en una plataforma de comercio electrónico especializada en
 - Para el usuario: navegación clara y rápida, proceso de compra simple y confiable, histórico de compras.
 
 - Para el equipo: control centralizado de inventario y pedidos, base técnica escalable, separación de responsabilidades (front/admin), reducción de errores operativos y facilidades para a futuro extender a pagos reales e integraciones futuras.
+
+## Integrantes del equipo.
+- Juan Pablo Corena.
+- David Restrepo.
+- Sebastian Acevedo.
