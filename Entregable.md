@@ -29,5 +29,7 @@ El proyecto consiste en una plataforma de comercio electrónico especializada en
 ## Diagrama
 ![Imagen de WhatsApp 2025-08-28 a las 17 45 46_287100e7](https://github.com/user-attachments/assets/9568abc7-f752-489f-93c1-e9f64d34aada)
 
-## Diagrama de arquitectura.
+## Diagrama de arquitectura MVT.
+![DiagramMVTArquitectura](https://github.com/user-attachments/assets/58140717-e671-4537-9be7-0d003e7af422)
+
 
