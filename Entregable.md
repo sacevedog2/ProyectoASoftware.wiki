@@ -1,6 +1,7 @@
 # Entregable.
 
 ## Logo de equipo.
+<img width="1024" height="1024" alt="silhouette11" src="https://github.com/user-attachments/assets/ac84e0ca-0f2b-4f90-9d77-d4376c4f4f72" />
 
 ## Modelo verbal definitivo.
 El proyecto consiste en una plataforma de comercio electrónico especializada en moda y ropa, orientada a brindar una experiencia de usuario intuitiva, personalizada y eficiente. Los usuarios podrán registrarse, explorar el catálogo por categorías, añadir productos al carrito, generar pedidos y completar un proceso de pago simulado. El sistema se desarrollará con diseño orientado a objetos sobre una arquitectura robusta y escalable (patrón MVT con Django), garantizando mantenibilidad y crecimiento futuro.
