@@ -7,6 +7,7 @@ El proyecto consiste en una plataforma de comercio electrónico especializada en
 1. [Entregable](./Entregable)
 2. [Guía de estilo de programación](./Guía)
 3. [Reglas de Programación](./Reglas)
+4. [Funcionalidades Interesantes](https://github.com/sacevedog2/ProyectoASoftware/wiki/Funcionalidades-Interesantes)
 
 ## Integrantes del equipo.
 - Juan Pablo Corena.
