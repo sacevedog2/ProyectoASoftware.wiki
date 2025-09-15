@@ -8,6 +8,7 @@ El proyecto consiste en una plataforma de comercio electrónico especializada en
 2. [Guía de estilo de programación](./Guía)
 3. [Reglas de Programación](./Reglas)
 4. [Funcionalidades Interesantes](./Funcionalidades-Interesantes)
+5. [Pantallazos](./Pantallazos)
 
 ## Integrantes del equipo.
 - Juan Pablo Corena.
